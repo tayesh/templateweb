@@ -6,7 +6,6 @@ import {
   RouterProvider,
 } from "react-router-dom";
 import Root from './Components/Root/Root';
-import RegistrationFormContainer from './Components/Regular Registration/RegistrationFormContainer';
 
 const router = createBrowserRouter([
   {
